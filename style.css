@@ -1,0 +1,44 @@
+:root { --mx: 720px; }
+
+body {
+    font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+    margin: 0;
+    background: #fafafa;
+    color: #111;
+}
+
+.main {
+    max-width: var(--mx);
+    margin: 48px auto;
+    padding: 0 16px;
+}
+
+h1 {
+    margin: 0 0 16px;
+}
+
+.controls {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+#output {
+    margin-top: 16px;
+    font-weight: 600;
+}
+
+button {
+    padding: 8px 16px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    background: white;
+    cursor: pointer;
+}
+
+input, select {
+    padding: 8px 10px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+}
